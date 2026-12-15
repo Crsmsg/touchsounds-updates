@@ -1,6 +1,6 @@
 {
- "versionCode": 196,
- "versionName": "8.36",
- "sha256": "0363e45605984edb570da4deae1d6b9b7b4f11d41ce02c9889de242d83786cfc",
- "notes": "Updater fixes + animation-off fix"
+ "versionCode": 197,
+ "versionName": "8.37",
+ "sha256": "803a215fac8c165c57a4ce70001824da465b7c46680b26bfe7513124550cc516",
+ "notes": "Updater test build"
 }
