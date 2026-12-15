@@ -1,7 +1,7 @@
 {
- "versionCode": 210,
- "versionName": "8.50",
- "sha256": "0b786aaca066838ee1f11d705c0c91df68fc72d6f78197e5a81d3fc47e5d5769",
+ "versionCode": 214,
+ "versionName": "8.54",
+ "sha256": "b6de94b21dd61453d19cf957e3661e68b8019c91d7b0e0bb825c1b87d0565b93",
  "b64Bytes": 700089,
- "notes": "Friendly update errors + hourly auto-check"
+ "notes": "Floating-bar test build"
 }
