@@ -1,7 +1,7 @@
 {
- "versionCode": 203,
- "versionName": "8.43",
- "sha256": "7c77d7a675f372539603033847108580f4de3d5ef766257926335abb9b7a565c",
+ "versionCode": 204,
+ "versionName": "8.44",
+ "sha256": "dfdcb9afa657762ad672eb96af5b81eff355c282c180fcd32dbf1e8be228c748",
  "b64Bytes": 700089,
- "notes": "Download percentage fixed"
+ "notes": "Percentage test"
 }
