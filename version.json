@@ -1,6 +1,7 @@
 {
- "versionCode": 202,
- "versionName": "8.42",
- "sha256": "26ce2c7934a27c863146fbdebd5081d8538b80a4cdcf5941493953cbbf113bd1",
- "notes": "Banner download percentage + failure reporting"
+ "versionCode": 203,
+ "versionName": "8.43",
+ "sha256": "7c77d7a675f372539603033847108580f4de3d5ef766257926335abb9b7a565c",
+ "b64Bytes": 700089,
+ "notes": "Download percentage fixed"
 }
