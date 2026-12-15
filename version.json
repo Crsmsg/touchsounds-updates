@@ -1,7 +1,7 @@
 {
- "versionCode": 219,
- "versionName": "8.59",
- "sha256": "9c9c97e0eb7f4c4a19c4150f908a0974c02e30994d27c005c1dd6eb3e970e5ba",
+ "versionCode": 220,
+ "versionName": "8.60",
+ "sha256": "228dbd9d6078acc4979a1dd49a70c3990afa957d14342bc486528ad60670b4d7",
  "b64Bytes": 700089,
  "notes": "Test update"
 }
