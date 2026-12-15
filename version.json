@@ -1,7 +1,7 @@
 {
- "versionCode": 208,
- "versionName": "8.48",
- "sha256": "5e37e7792a5e8a541fc41e95def82c54374ba4ef5e74fcfa0c72e3a5a2a73edf",
+ "versionCode": 209,
+ "versionName": "8.49",
+ "sha256": "6148f5191543fa34f26eab48f3612cc961816f34c908faac5dd4620f6994aa7a",
  "b64Bytes": 700089,
- "notes": "Cleanup test"
+ "notes": "App reopens itself after update"
 }
