@@ -1,6 +1,6 @@
 {
- "versionCode": 197,
- "versionName": "8.37",
- "sha256": "803a215fac8c165c57a4ce70001824da465b7c46680b26bfe7513124550cc516",
- "notes": "Updater test build"
+ "versionCode": 198,
+ "versionName": "8.38",
+ "sha256": "02bfefd629a81bbf8a09dfc35d003d27c54c6f84a35631707b82f8ea19db956c",
+ "notes": "Updater checks via GitHub API (no stale cache)"
 }
