@@ -1,7 +1,7 @@
 {
- "versionCode": 206,
- "versionName": "8.46",
- "sha256": "1011fa89df033a8c43a0817c7511b5c4705c9e5b5c770fa0e9034c49ed9e0201",
+ "versionCode": 207,
+ "versionName": "8.47",
+ "sha256": "6eb498a2b96827b333ef5333c8dc89c7a4052676d319734b66900b6d7d698ecb",
  "b64Bytes": 700089,
- "notes": "Updater snapshot-pinned downloads"
+ "notes": "Update file cleanup"
 }
