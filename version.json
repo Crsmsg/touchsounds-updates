@@ -1,7 +1,7 @@
 {
- "versionCode": 204,
- "versionName": "8.44",
- "sha256": "dfdcb9afa657762ad672eb96af5b81eff355c282c180fcd32dbf1e8be228c748",
+ "versionCode": 205,
+ "versionName": "8.45",
+ "sha256": "a08711c94dcdbf85b724e435f2a5e964366d02f9ef27d6c14fab75ca43602a40",
  "b64Bytes": 700089,
- "notes": "Percentage test"
+ "notes": "Updater auto-retry"
 }
