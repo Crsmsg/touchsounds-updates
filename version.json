@@ -1,6 +1,6 @@
 {
- "versionCode": 194,
- "versionName": "8.34",
- "sha256": "4cc2b57099de95ca511ac5879f59b39c64f1d0165559cc481d5f2f1aeef12027",
- "notes": "Self-updater added"
+ "versionCode": 195,
+ "versionName": "8.35",
+ "sha256": "2c6f1fb8a42498a06fc6252b143372ceb94023e8bd1360a11021a8c04be7babb",
+ "notes": "Fix: touch animation no longer appears when off"
 }
