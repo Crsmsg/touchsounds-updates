@@ -1,6 +1,6 @@
 {
- "versionCode": 199,
- "versionName": "8.39",
- "sha256": "51203358a948f6665ce0649c3640f38000002164e9d254a2dcf824ace06d6010",
- "notes": "Self-update test"
+ "versionCode": 200,
+ "versionName": "8.40",
+ "sha256": "12e9382931e11d3c42cd5c8007c673387bfc535101bee1ad7ca8a297246d9cde",
+ "notes": "Update banner on app open"
 }
