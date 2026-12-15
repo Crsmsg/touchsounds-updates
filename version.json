@@ -1,7 +1,7 @@
 {
- "versionCode": 205,
- "versionName": "8.45",
- "sha256": "a08711c94dcdbf85b724e435f2a5e964366d02f9ef27d6c14fab75ca43602a40",
+ "versionCode": 206,
+ "versionName": "8.46",
+ "sha256": "1011fa89df033a8c43a0817c7511b5c4705c9e5b5c770fa0e9034c49ed9e0201",
  "b64Bytes": 700089,
- "notes": "Updater auto-retry"
+ "notes": "Updater snapshot-pinned downloads"
 }
