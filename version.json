@@ -1,7 +1,7 @@
 {
- "versionCode": 207,
- "versionName": "8.47",
- "sha256": "6eb498a2b96827b333ef5333c8dc89c7a4052676d319734b66900b6d7d698ecb",
+ "versionCode": 208,
+ "versionName": "8.48",
+ "sha256": "5e37e7792a5e8a541fc41e95def82c54374ba4ef5e74fcfa0c72e3a5a2a73edf",
  "b64Bytes": 700089,
- "notes": "Update file cleanup"
+ "notes": "Cleanup test"
 }
