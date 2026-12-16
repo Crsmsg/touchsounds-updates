@@ -1,1 +1,1 @@
-{"versionCode": 241, "versionName": "9.11", "sha256": "5eb24a98f866f3659b92b96a983adb89e45dd555d1c065f077beed2bb6ac93ac", "b64Bytes": 339498, "notes": "Fix: app-open update check always runs after an update; manual checks no longer suppress it."}
+{"versionCode": 243, "versionName": "9.13", "sha256": "e1a8ed074b4520a42d089a7c3e1f1253941582fbfa5fb6ff2204841fe11d33b0", "b64Bytes": 339498, "notes": "Test build: same as v9.12, to test that reopening the app finds the update by itself."}
