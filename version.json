@@ -1,7 +1,1 @@
-{
- "versionCode": 222,
- "versionName": "8.62",
- "sha256": "575c4afe11a9c2ace7bcdd0f940b5974da94d299cb00a2ec55c72ced70038ed0",
- "b64Bytes": 705827,
- "notes": "Hide status icon option"
-}
+{"versionCode": 236, "versionName": "9.6", "sha256": "351b0f47a8622ab75f5e4e59b92a2826c38aaddb6e8223b884b71169aabbe749", "b64Bytes": 339498, "notes": "Per-app themes and volumes now show app icons. Lighter CPU use (adaptive checks), loading circle in Choose apps, Allow Bluetooth button."}
