@@ -1,7 +1,7 @@
 {
- "versionCode": 220,
- "versionName": "8.60",
- "sha256": "228dbd9d6078acc4979a1dd49a70c3990afa957d14342bc486528ad60670b4d7",
- "b64Bytes": 700089,
- "notes": "Test update"
+ "versionCode": 221,
+ "versionName": "8.61",
+ "sha256": "d5ef19f843718a9f076031456971e19bc0784276b285e1fabe735445f285d0e9",
+ "b64Bytes": 705722,
+ "notes": "New Material notification icon"
 }
