@@ -1,1 +1,1 @@
-{"versionCode": 236, "versionName": "9.6", "sha256": "351b0f47a8622ab75f5e4e59b92a2826c38aaddb6e8223b884b71169aabbe749", "b64Bytes": 339498, "notes": "Per-app themes and volumes now show app icons. Lighter CPU use (adaptive checks), loading circle in Choose apps, Allow Bluetooth button."}
+{"versionCode": 237, "versionName": "9.7", "sha256": "6745d8f3a73d42e6aea268890b37d78ccaeb6bed604679f6ddb627f5876c4558", "b64Bytes": 339498, "notes": "Fix: service auto-starts reliably after an update (Shizuku connection retries). Per-app lists show app icons."}
