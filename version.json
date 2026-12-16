@@ -1,1 +1,1 @@
-{"versionCode": 237, "versionName": "9.7", "sha256": "6745d8f3a73d42e6aea268890b37d78ccaeb6bed604679f6ddb627f5876c4558", "b64Bytes": 339498, "notes": "Fix: service auto-starts reliably after an update (Shizuku connection retries). Per-app lists show app icons."}
+{"versionCode": 238, "versionName": "9.8", "sha256": "3152054f0dd21b0873c6bc373ece241f92d75eb598d7b3b7086a5c55130a1239", "b64Bytes": 339498, "notes": "Test build: same as v9.7, to re-test auto-start after update."}
