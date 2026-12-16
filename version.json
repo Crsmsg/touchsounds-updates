@@ -1,1 +1,1 @@
-{"versionCode": 240, "versionName": "9.10", "sha256": "67a36e4210f6c2a14e8ae4afe248019e1be9ec9bfddf9583af23c5adc1ab1e47", "b64Bytes": 339498, "notes": "Update checks only when the app opens - background check removed for battery."}
+{"versionCode": 241, "versionName": "9.11", "sha256": "5eb24a98f866f3659b92b96a983adb89e45dd555d1c065f077beed2bb6ac93ac", "b64Bytes": 339498, "notes": "Fix: app-open update check always runs after an update; manual checks no longer suppress it."}
