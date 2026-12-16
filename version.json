@@ -1,1 +1,1 @@
-{"versionCode": 238, "versionName": "9.8", "sha256": "3152054f0dd21b0873c6bc373ece241f92d75eb598d7b3b7086a5c55130a1239", "b64Bytes": 339498, "notes": "Test build: same as v9.7, to re-test auto-start after update."}
+{"versionCode": 239, "versionName": "9.9", "sha256": "b2a61145f476b035bf46b3c8453ea3717ea6e6257e5b62378a9c2ed73aa3f4a1", "b64Bytes": 339498, "notes": "Fix: opening the app checks for updates right away (no more 1-hour wait)."}
