@@ -1,1 +1,1 @@
-{"versionCode": 239, "versionName": "9.9", "sha256": "b2a61145f476b035bf46b3c8453ea3717ea6e6257e5b62378a9c2ed73aa3f4a1", "b64Bytes": 339498, "notes": "Fix: opening the app checks for updates right away (no more 1-hour wait)."}
+{"versionCode": 240, "versionName": "9.10", "sha256": "67a36e4210f6c2a14e8ae4afe248019e1be9ec9bfddf9583af23c5adc1ab1e47", "b64Bytes": 339498, "notes": "Update checks only when the app opens - background check removed for battery."}
