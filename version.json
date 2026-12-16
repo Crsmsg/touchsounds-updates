@@ -1,7 +1,7 @@
 {
- "versionCode": 221,
- "versionName": "8.61",
- "sha256": "d5ef19f843718a9f076031456971e19bc0784276b285e1fabe735445f285d0e9",
- "b64Bytes": 705722,
- "notes": "New Material notification icon"
+ "versionCode": 222,
+ "versionName": "8.62",
+ "sha256": "575c4afe11a9c2ace7bcdd0f940b5974da94d299cb00a2ec55c72ced70038ed0",
+ "b64Bytes": 705827,
+ "notes": "Hide status icon option"
 }
